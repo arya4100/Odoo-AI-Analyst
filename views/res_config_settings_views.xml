@@ -8,11 +8,8 @@
             <xpath expr="//form" position="inside">
                 <app data-string="AI Copilot" string="AI Copilot" name="ai_data_analyst">
                     <block title="AI Integration Settings" name="ai_data_analyst_setting_container">
-                        <setting id="api_key_setting" title="LLM API Key" help="Your API key to process human language.">
-                            <field name="ai_copilot_api_key"/>
-                        </setting>
-                        <setting id="demo_mode_setting" title="Demo Mode" help="Mock the LLM response to save tokens during demonstrations.">
-                            <field name="ai_copilot_demo_mode"/>
+                        <setting id="api_key_setting" title="Gemini API Key" help="Obtain your key from Google AI Studio.">
+                            <field name="ai_copilot_api_key" password="True"/>
                         </setting>
                     </block>
                 </app>

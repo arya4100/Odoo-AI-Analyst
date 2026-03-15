@@ -11,8 +11,8 @@ Features:
 - Dynamically query Odoo databases.
 - Generate HTML charts and summaries.
     """,
-    'author': 'Antigravity',
-    'website': 'https://example.com',
+    'author': 'Arya Patel',
+    'website': 'https://github.com/arya4100/Odoo-AI-Analyst',
     'depends': ['base', 'web', 'mail'],
     'data': [
         'security/ir.model.access.csv',

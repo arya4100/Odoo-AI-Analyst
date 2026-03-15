@@ -10,7 +10,6 @@ Instead of writing complex Postgres SQL or manually building Chart.js widgets, y
 * **Natural Language Queries**: Type any question and let the AI instantly map it to the underlying `sale.order`, `product.template`, or `stock.quant` structure.
 * **Instant Dashboard Rendering**: Receives JSON results from the Odoo ORM and dynamically generates Chart.js components (doughnut charts, bar charts, data tables) on the fly.
 * **Cron Job Automation & Weekly CEO Reporting**: Built with a scheduled action (`ir.cron`) that aggregates the last 7 days of performance and automatically fires a formatted email containing the interactive dashboard.
-* **Demo Mode**: Allows developers to evaluate the module's generated UI/UX instantly with hardcoded intelligent dashboards without an expensive API key configuration.
 * **Architecture-Safe execution**: Uses strict string enforcement to ensure the LLM can only `SELECT` and read content, rendering the database safe from hallucinations that might invoke `DROP` or `UPDATE` patterns.
 
 ## 🚀 Installation & Setup
@@ -19,24 +18,18 @@ Instead of writing complex Postgres SQL or manually building Chart.js widgets, y
    Download or clone this directory into your Odoo `addons` path:
    ```bash
    cd /path/to/odoo/addons
-   git clone https://github.com/yourusername/ai_data_analyst.git
+   git clone https://github.com/arya4100/Odoo-AI-Analyst.git
    ```
 
-2. **Install the App**
+2. **Set the API Key**
+   * Obtain an API key from [Google AI Studio](https://aistudio.google.com/api-keys).
+   * Open `models/ai_query.py` and insert your key into the `GEMINI_API_KEY` variable at the top of the file.
+
+3. **Install the App**
    * Activate Developer Mode in your Odoo configuration.
    * Go to **Apps**, click **"Update Apps List"**.
    * Search for `AI Data Analyst Copilot` and click **Install**.
-
-3. **Obtain an API Key (*Google AI Studio*)**
-   * Visit [Google AI Studio (API Keys)](https://aistudio.google.com/api-keys).
-   * Generate a free Gemini 1.5 Flash / Pro API key.
-
-4. **Connect the LLM in Odoo**
-   * Open the newly installed **AI Data Analyst** app.
-   * Navigate to the **Configuration** menu at the top.
-   * **Uncheck** constraints: "Enable Demo Mode".
-   * **Paste** your API key into the input field securely and Save.
-   * You are now fully connected to the active AI endpoint!
+   * The app is now ready to use without any further configuration.
 
 ## 📸 Screenshots
 <div align="center">
