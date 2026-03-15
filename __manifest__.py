@@ -24,5 +24,7 @@ Features:
     'application': True,
     'installable': True,
     'auto_install': False,
+    'price': 0.0,
+    'currency': 'EUR',
     'license': 'LGPL-3',
 }
