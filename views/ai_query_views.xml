@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Form View -->
+    <record id="view_ai_query_form" model="ir.ui.view">
+        <field name="name">ai.data.query.form</field>
+        <field name="model">ai.data.query</field>
+        <field name="arch" type="xml">
+            <form string="Data Analyst Copilot">
+                <header>
+                    <button name="action_execute_query" string="Run Analysis" type="object" class="oe_highlight" invisible="state == 'loading'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" readonly="1" force_save="1"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <field name="prompt" string="Ask me anything" placeholder="E.g. Show me the top 5 products whose sales dropped this quarter..." nolabel="0" colspan="2" height="150" widget="text"/>
+                    </group>
+                    
+                    <notebook invisible="state == 'draft'">
+                        <page string="Report">
+                            <field name="response_html" widget="html" nolabel="1" readonly="1" 
+                                   options="{'safe': False}"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Tree View -->
+    <record id="view_ai_query_tree" model="ir.ui.view">
+        <field name="name">ai.data.query.tree</field>
+        <field name="model">ai.data.query</field>
+        <field name="arch" type="xml">
+            <tree string="Query History">
+                <field name="name"/>
+                <field name="state"/>
+                <field name="create_date"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- App Action -->
+    <record id="action_ai_query" model="ir.actions.act_window">
+        <field name="name">Data Analyst AI</field>
+        <field name="res_model">ai.data.query</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Menus -->
+    <menuitem id="menu_ai_copilot_root" name="AI Data Analyst" web_icon="ai_data_analyst,static/description/icon.png" sequence="10"/>
+    <menuitem id="menu_ai_query" name="Ask Copilot" parent="menu_ai_copilot_root" action="action_ai_query" sequence="10"/>
+    <menuitem id="menu_ai_copilot_config" name="Configuration" parent="menu_ai_copilot_root" action="action_ai_copilot_configuration" sequence="100"/>
+</odoo>

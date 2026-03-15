@@ -1,0 +1,79 @@
+<section class="oe_container" style="font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;">
+    <div class="row align-items-center mt-4">
+        <div class="col-lg-12 text-center text-md-center">
+            <h1 style="color: #017e84; font-weight: bold; font-size: 3rem;">AI Data Analyst Copilot</h1>
+            <p style="font-size: 1.25rem; color: #444; margin-top: 15px;">
+                Replace your dashboard constraints with a Natural Language Data Analyst. Talk directly to your Odoo database, ask questions, and instantly receive dynamic Chart.js dashboards and summarized intelligence.
+            </p>
+            <div class="mt-4">
+                <span class="badge" style="background-color: #f16b23; font-size: 1rem; padding: 10px;">Odoo 17</span>
+                <span class="badge" style="background-color: #017e84; font-size: 1rem; padding: 10px;">Powered by Gemini 1.5 Pro</span>
+                <span class="badge" style="background-color: #1a1a1a; font-size: 1rem; padding: 10px;">Free & Auto Setup</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container mt-5">
+    <div style="background-color: #f9fbfd; padding: 40px; border-radius: 12px; box-shadow: 0px 4px 12px rgba(0,0,0,0.05);">
+        <h2 class="oe_slogan" style="color: #017e84;">How does it work?</h2>
+        <p class="oe_mt32 text-center" style="font-size: 1.15rem; color: #555;">
+            Stop writing complex SQL queries or building static dashboards. Simply type your question into the app in plain English.
+        </p>
+
+        <div class="row text-center mt-5">
+            <div class="col-md-4">
+                <h4 style="color: #f16b23;">1. Ask a Question</h4>
+                <p>Type anything, such as: <i>"How many products do we have in our inventory?"</i> or <i>"Show me a comparison of Q3 vs Q4 sales."</i></p>
+            </div>
+            <div class="col-md-4">
+                <h4 style="color: #f16b23;">2. AI Reads Schema & Queries</h4>
+                <p>The Copilot dynamically converts your language into a secure database query (Postgres) and fetches exactly the data required.</p>
+            </div>
+            <div class="col-md-4">
+                <h4 style="color: #f16b23;">3. Renders Beautiful Dashboards</h4>
+                <p>Instead of dry text, the AI builds interactive, animated HTML/Chart.js graphs and gives you a summary of actionable insights.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container mt-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6">
+            <h2 style="color: #017e84;">See it in action:</h2>
+            <p style="font-size: 1.15rem;">
+                This short screen recording shows the AI Data Analyst evaluating an existing Odoo 17 Database. 
+            </p>
+            <ul style="font-size: 1.05rem; line-height: 1.8;">
+                <li>🚀 <strong>Automated Cron Jobs:</strong> Sends weekly PDF summaries to executives summarizing the week.</li>
+                <li>🛡️ <strong>Secure Data Guardrails:</strong> AI is restricted from UPDATE/DROP commands.</li>
+                <li>🎯 <strong>Cross-Module Accuracy:</strong> Connects dot between Sales, Inventory, and CRM automatically.</li>
+            </ul>
+        </div>
+        <div class="col-lg-6">
+            <img src="screenshot_1.png" class="img img-responsive shadow rounded" style="border: 2px solid #eee; width: 100%;" alt="Odoo AI Analyst Snapshot"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container mt-5 mb-5 pb-5">
+    <div class="text-center">
+        <h2 style="color: #017e84;">Setup Instructions</h2>
+        <div style="text-align: left; max-width: 800px; margin: 0 auto; background: #fff; border-left: 5px solid #017e84; padding: 20px; box-shadow: 0px 4px 10px rgba(0,0,0,0.05);">
+            <h4>Getting out of Demo Mode (For Real Usage)</h4>
+            <p>
+                By default, this module comes with <b>Demo Mode</b> enabled. In Demo Mode, the app will *always* respond with a mock-up Sales Chart to prevent using expensive API tokens during general reviews. If you ask it "How many products do we have?", it will still show the Demo Sales report!
+            </p>
+            <hr/>
+            <p><b>To unlock the Live AI:</b></p>
+            <ol>
+                <li>In Odoo, open the <b>AI Data Analyst</b> App.</li>
+                <li>Click <b>Configuration</b> at the top menu.</li>
+                <li>Uncheck the <b>Demo Mode</b> checkbox.</li>
+                <li>Paste your free <b>Google Gemini API Key</b> into the LLM API Key field and save.</li>
+            </ol>
+            <p>That's it! Now the Copilot will dynamically read your schema and answer *any* question you type!</p>
+        </div>
+    </div>
+</section>
